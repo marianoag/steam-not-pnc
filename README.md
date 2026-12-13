@@ -14,9 +14,9 @@ Add a button on the Steam store page to flag a game as not Point & Click (report
 
 Userscripts run inside a browser userscript manager extension such as **Violentmonkey** or **Tampermonkey**.
 
-1. **Install a userscript manager extension** in your browser ([Violentmonkey](https://violentmonkey.github.io/get-it/) is recommended, or [Tampermonkey](https://www.tampermonkey.net/)).
-2. **Open the raw userscript file** on GitHub:
-   `https://raw.githubusercontent.com/marianoag/steam-not-pnc/main/steam-not-pnc.user.js`
+1. **Install a userscript manager extension** in your browser:
+   [Violentmonkey](https://violentmonkey.github.io/get-it/) is recommended, or [Tampermonkey](https://www.tampermonkey.net/).
+2. **Open the [userscript](https://raw.githubusercontent.com/marianoag/steam-not-pnc/main/steam-not-pnc.user.js) **
 3. **Confirm installation** when your userscript manager prompts you.
 4. **Open a Steam store page** (`https://store.steampowered.com/app/...`) and refresh if it was already open.
 
